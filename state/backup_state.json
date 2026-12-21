@@ -1,0 +1,1419 @@
+{
+    "switches": {
+        "Villa 01|10.8.10.119": {
+            "name": "Villa 01",
+            "ip": "10.8.10.119",
+            "last_hash": "30cc06ae3fe84e6ad3dfe30829ee17ae0c3c406d50a3e0b504579abcda3f506f",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140146",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_01_10.8.10.119.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_01.txt",
+                    "hash": "6fd1eb1eef3f57990fbdac2c2dbb78c31164674a4f00c9968236bd2e97bf6807"
+                },
+                {
+                    "timestamp": "2026-11-30_142142_445827",
+                    "backup": "backup/ICX7150-C12-POE_Villa_01_10.8.10.119_2026-11-30_142142_445827.txt",
+                    "paste_ready": "paste_ready/Villa_01_2026-11-30_142142_445827.txt",
+                    "hash": "c1fc7dd6c635377499ad9b8b1de97407bc433137ae66dfbb6d0b02a702f45c56"
+                },
+                {
+                    "timestamp": "2026-12-01_121925_815231",
+                    "backup": "backup/ICX7150-C12-POE_Villa_01_10.8.10.119_2026-12-01_121925_815231.txt",
+                    "paste_ready": "paste_ready/Villa_01_2026-12-01_121925_815231.txt",
+                    "hash": "30cc06ae3fe84e6ad3dfe30829ee17ae0c3c406d50a3e0b504579abcda3f506f"
+                }
+            ]
+        },
+        "Villa 02|10.8.10.120": {
+            "name": "Villa 02",
+            "ip": "10.8.10.120",
+            "last_hash": "231c7efc27a270ce739a230a41917a5af95194dcc8c4a6ca466f2ef7565aaf58",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140153",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_02_10.8.10.120.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_02.txt",
+                    "hash": "1767207df2da5bc02a4e8300b2ac80c61ab3382173fd5be4555bea97c21dd675"
+                },
+                {
+                    "timestamp": "2026-11-30_142151_625754",
+                    "backup": "backup/ICX7150-C12-POE_Villa_02_10.8.10.120_2026-11-30_142151_625754.txt",
+                    "paste_ready": "paste_ready/Villa_02_2026-11-30_142151_625754.txt",
+                    "hash": "231c7efc27a270ce739a230a41917a5af95194dcc8c4a6ca466f2ef7565aaf58"
+                }
+            ]
+        },
+        "Villa 03|10.8.10.121": {
+            "name": "Villa 03",
+            "ip": "10.8.10.121",
+            "last_hash": "07d7fdad4efdbb06b725fba01858ab34ac3abe5ab3956bed85484af6ed54ffef",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140159",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_03_10.8.10.121.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_03.txt",
+                    "hash": "7009f6008398b0b6614303afa12f82a6e1812d512c96286a3d64910e55d11f65"
+                },
+                {
+                    "timestamp": "2026-11-30_142201_292210",
+                    "backup": "backup/ICX7150-C12-POE_Villa_03_10.8.10.121_2026-11-30_142201_292210.txt",
+                    "paste_ready": "paste_ready/Villa_03_2026-11-30_142201_292210.txt",
+                    "hash": "07d7fdad4efdbb06b725fba01858ab34ac3abe5ab3956bed85484af6ed54ffef"
+                }
+            ]
+        },
+        "Villa 04|10.8.10.122": {
+            "name": "Villa 04",
+            "ip": "10.8.10.122",
+            "last_hash": "898d19ec8ed93168385edc01b6a2d6e66db4a885e1ad90bfd1c25933f310f3fc",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140205",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_04_10.8.10.122.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_04.txt",
+                    "hash": "b3ee7c9a4c6fd106b01878a9a9765866586ea7c3fbda0e7be5d9d4804bb561ec"
+                },
+                {
+                    "timestamp": "2026-11-30_142210_941930",
+                    "backup": "backup/ICX7150-C12-POE_Villa_04_10.8.10.122_2026-11-30_142210_941930.txt",
+                    "paste_ready": "paste_ready/Villa_04_2026-11-30_142210_941930.txt",
+                    "hash": "898d19ec8ed93168385edc01b6a2d6e66db4a885e1ad90bfd1c25933f310f3fc"
+                }
+            ]
+        },
+        "Villa 06|10.8.10.124": {
+            "name": "Villa 06",
+            "ip": "10.8.10.124",
+            "last_hash": "b5fd438e8135792162a4d69f49ba995bc2a7add9533bc7058e129784a73d303a",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140231",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_06_10.8.10.124.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_06.txt",
+                    "hash": "31d60ed37e7dd9f06c23f6dfd122f7e6317aedc589dbf11df3588296756a0de1"
+                },
+                {
+                    "timestamp": "2026-11-30_142229_289480",
+                    "backup": "backup/ICX7150-C12-POE_Villa_06_10.8.10.124_2026-11-30_142229_289480.txt",
+                    "paste_ready": "paste_ready/Villa_06_2026-11-30_142229_289480.txt",
+                    "hash": "b5fd438e8135792162a4d69f49ba995bc2a7add9533bc7058e129784a73d303a"
+                }
+            ]
+        },
+        "Villa 07|10.8.10.125": {
+            "name": "Villa 07",
+            "ip": "10.8.10.125",
+            "last_hash": "c70f295bcb7e677c4c199e8ae7edd013d3e716a5d271133f0ecc6a73202830c1",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140237",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_07_10.8.10.125.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_07.txt",
+                    "hash": "ee75806463a4bcad5bd91b6025697da113f06d232bbc016a0c097cafa26efb0c"
+                },
+                {
+                    "timestamp": "2026-11-30_142239_000938",
+                    "backup": "backup/ICX7150-C12-POE_Villa_07_10.8.10.125_2026-11-30_142239_000938.txt",
+                    "paste_ready": "paste_ready/Villa_07_2026-11-30_142239_000938.txt",
+                    "hash": "c70f295bcb7e677c4c199e8ae7edd013d3e716a5d271133f0ecc6a73202830c1"
+                }
+            ]
+        },
+        "Villa 08|10.8.10.126": {
+            "name": "Villa 08",
+            "ip": "10.8.10.126",
+            "last_hash": "d295bf24805dc8571f3d418e76ea1b617775de3c1b2e332087994e0634d283f5",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140243",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_08_10.8.10.126.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_08.txt",
+                    "hash": "775d1c82321227c3c1183d8378ae7cd5feb170b5c632cf883fcb59dd5d9dd550"
+                },
+                {
+                    "timestamp": "2026-11-30_142248_304413",
+                    "backup": "backup/ICX7150-C12-POE_Villa_08_10.8.10.126_2026-11-30_142248_304413.txt",
+                    "paste_ready": "paste_ready/Villa_08_2026-11-30_142248_304413.txt",
+                    "hash": "d295bf24805dc8571f3d418e76ea1b617775de3c1b2e332087994e0634d283f5"
+                }
+            ]
+        },
+        "Villa 09|10.8.10.127": {
+            "name": "Villa 09",
+            "ip": "10.8.10.127",
+            "last_hash": "a6b153f0629fbed3c98c0e873040633e1ad1501ee7f3dab288e1db98044efa26",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140250",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_09_10.8.10.127.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_09.txt",
+                    "hash": "abbaa770bd36eb06eab41aa8c6a83d9888b9e151f77520de797ff3b006f0fee6"
+                },
+                {
+                    "timestamp": "2026-11-30_142257_496241",
+                    "backup": "backup/ICX7150-C12-POE_Villa_09_10.8.10.127_2026-11-30_142257_496241.txt",
+                    "paste_ready": "paste_ready/Villa_09_2026-11-30_142257_496241.txt",
+                    "hash": "a6b153f0629fbed3c98c0e873040633e1ad1501ee7f3dab288e1db98044efa26"
+                }
+            ]
+        },
+        "Villa 10|10.8.10.128": {
+            "name": "Villa 10",
+            "ip": "10.8.10.128",
+            "last_hash": "f4f7996e28a5794da41a9081730a08158a8adaba3f6e487884811f756254200c",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140256",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_10_10.8.10.128.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_10.txt",
+                    "hash": "64f232a02fd8a9d25ecad750c1ceadaa677e353da35d2680b3cd8a9afe2bf14f"
+                },
+                {
+                    "timestamp": "2026-11-30_142313_347410",
+                    "backup": "backup/ICX7150-C12-POE_Villa_10_10.8.10.128_2026-11-30_142313_347410.txt",
+                    "paste_ready": "paste_ready/Villa_10_2026-11-30_142313_347410.txt",
+                    "hash": "f4f7996e28a5794da41a9081730a08158a8adaba3f6e487884811f756254200c"
+                }
+            ]
+        },
+        "Villa 11|10.8.10.129": {
+            "name": "Villa 11",
+            "ip": "10.8.10.129",
+            "last_hash": "22e1ab6eb1e96ea0e2d3788352352ce1da2f924a5b4ff779175a2056336bbd93",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140302",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_11_10.8.10.129.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_11.txt",
+                    "hash": "35d85153eb2420ce7f6f4ded5f9a1d97606b7b655c42e946ec4de2a0f0d3c3a5"
+                },
+                {
+                    "timestamp": "2026-11-30_142323_022158",
+                    "backup": "backup/ICX7150-C12-POE_Villa_11_10.8.10.129_2026-11-30_142323_022158.txt",
+                    "paste_ready": "paste_ready/Villa_11_2026-11-30_142323_022158.txt",
+                    "hash": "22e1ab6eb1e96ea0e2d3788352352ce1da2f924a5b4ff779175a2056336bbd93"
+                }
+            ]
+        },
+        "Villa 12|10.8.10.130": {
+            "name": "Villa 12",
+            "ip": "10.8.10.130",
+            "last_hash": "53f4f5dbe8ec4f3ebe2b7c7f7831b5ad476ba51738b75f3a43cc6f46d9526464",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140309",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_12_10.8.10.130.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_12.txt",
+                    "hash": "e1bcf67a9437ffa1e436ccb26a7e1cc0c57923f38e9abb3e71f3dd4a5d28bb2b"
+                },
+                {
+                    "timestamp": "2026-11-30_142332_509643",
+                    "backup": "backup/ICX7150-C12-POE_Villa_12_10.8.10.130_2026-11-30_142332_509643.txt",
+                    "paste_ready": "paste_ready/Villa_12_2026-11-30_142332_509643.txt",
+                    "hash": "53f4f5dbe8ec4f3ebe2b7c7f7831b5ad476ba51738b75f3a43cc6f46d9526464"
+                }
+            ]
+        },
+        "Villa 14|10.8.10.131": {
+            "name": "Villa 14",
+            "ip": "10.8.10.131",
+            "last_hash": "55fdb0a905d5fec762a3ee9bf7bfedc5b9757f9fa116bdc5c8434c440e977e4f",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140316",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_14_10.8.10.131.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_14.txt",
+                    "hash": "2cd38a8f43f5eb35897e97c1e0d51bab4433595201c47cf2fb3606314fad464c"
+                },
+                {
+                    "timestamp": "2026-11-30_142632_460019",
+                    "backup": "backup/ICX7150-C12-POE_Villa_14_10.8.10.131_2026-11-30_142632_460019.txt",
+                    "paste_ready": "paste_ready/Villa_14_2026-11-30_142632_460019.txt",
+                    "hash": "55fdb0a905d5fec762a3ee9bf7bfedc5b9757f9fa116bdc5c8434c440e977e4f"
+                }
+            ]
+        },
+        "Villa 15|10.8.10.132": {
+            "name": "Villa 15",
+            "ip": "10.8.10.132",
+            "last_hash": "66d16d60fa921721da9d1510d63824ab3e7f128c1d790e3d717a3260f75c1424",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140323",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_15_10.8.10.132.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_15.txt",
+                    "hash": "80d1634228c039a9ade63665e1aa8abcb69d31e3feb0bcd4b56b1a1de18756e2"
+                },
+                {
+                    "timestamp": "2026-11-30_142642_149738",
+                    "backup": "backup/ICX7150-C12-POE_Villa_15_10.8.10.132_2026-11-30_142642_149738.txt",
+                    "paste_ready": "paste_ready/Villa_15_2026-11-30_142642_149738.txt",
+                    "hash": "66d16d60fa921721da9d1510d63824ab3e7f128c1d790e3d717a3260f75c1424"
+                }
+            ]
+        },
+        "Villa 16|10.8.10.133": {
+            "name": "Villa 16",
+            "ip": "10.8.10.133",
+            "last_hash": "c17841b482d14bcfbac670bd26167704589c1e6814edb63863c92aa30d0549fe",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140330",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_16_10.8.10.133.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_16.txt",
+                    "hash": "c17841b482d14bcfbac670bd26167704589c1e6814edb63863c92aa30d0549fe"
+                }
+            ]
+        },
+        "Villa 17|10.8.10.134": {
+            "name": "Villa 17",
+            "ip": "10.8.10.134",
+            "last_hash": "7e3ce966ba7b64c02ffa3ba878db2ed4361c345ff30dbe17892762e2bf88906c",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140337",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_17_10.8.10.134.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_17.txt",
+                    "hash": "c4013ffc21d37d2248a6c46a7a93566b9009e5342c2240d5be465c5a42eb78df"
+                },
+                {
+                    "timestamp": "2026-11-30_142720_863953",
+                    "backup": "backup/ICX7150-C12-POE_Villa_17_10.8.10.134_2026-11-30_142720_863953.txt",
+                    "paste_ready": "paste_ready/Villa_17_2026-11-30_142720_863953.txt",
+                    "hash": "7e3ce966ba7b64c02ffa3ba878db2ed4361c345ff30dbe17892762e2bf88906c"
+                }
+            ]
+        },
+        "Villa 18|10.8.10.135": {
+            "name": "Villa 18",
+            "ip": "10.8.10.135",
+            "last_hash": "96651a007930bfc290cc22b32626e9ce32b07de63beee1eb192389bdb8f92cdd",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140344",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_18_10.8.10.135.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_18.txt",
+                    "hash": "97eecb3e9a8f125d7e8d553499bf9d40e9c00510668aa1ea58505f141f8ea753"
+                },
+                {
+                    "timestamp": "2026-11-30_142730_551659",
+                    "backup": "backup/ICX7150-C12-POE_Villa_18_10.8.10.135_2026-11-30_142730_551659.txt",
+                    "paste_ready": "paste_ready/Villa_18_2026-11-30_142730_551659.txt",
+                    "hash": "96651a007930bfc290cc22b32626e9ce32b07de63beee1eb192389bdb8f92cdd"
+                }
+            ]
+        },
+        "Villa 19|10.8.10.136": {
+            "name": "Villa 19",
+            "ip": "10.8.10.136",
+            "last_hash": "1ef1b392c891789f7d8537521cdc93f1a1e70f93f7d3a0ffcfefa94476a002c6",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140350",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_19_10.8.10.136.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_19.txt",
+                    "hash": "0c2a35992dca5170af1816c4596d24a1aa9ddd50290d76a4a4badd28044c6cbe"
+                },
+                {
+                    "timestamp": "2026-11-30_142740_209288",
+                    "backup": "backup/ICX7150-C12-POE_Villa_19_10.8.10.136_2026-11-30_142740_209288.txt",
+                    "paste_ready": "paste_ready/Villa_19_2026-11-30_142740_209288.txt",
+                    "hash": "1ef1b392c891789f7d8537521cdc93f1a1e70f93f7d3a0ffcfefa94476a002c6"
+                }
+            ]
+        },
+        "Villa 20|10.8.10.137": {
+            "name": "Villa 20",
+            "ip": "10.8.10.137",
+            "last_hash": "9ec28fcaa463233e6be653c56db89f3027b8c698a77fafb50bee9b52a3226458",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140358",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_20_10.8.10.137.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_20.txt",
+                    "hash": "9ec28fcaa463233e6be653c56db89f3027b8c698a77fafb50bee9b52a3226458"
+                }
+            ]
+        },
+        "Villa 21|10.8.10.138": {
+            "name": "Villa 21",
+            "ip": "10.8.10.138",
+            "last_hash": "5c2cc430402e5394e6723c5823d19ac71b56f2f057e6de732e1bd3fa6afe51da",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140404",
+                    "backup": "backup/2026-11-26/Stackable_ICX7250-24-HPOE_Villa_21_10.8.10.138.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_21.txt",
+                    "hash": "5c2cc430402e5394e6723c5823d19ac71b56f2f057e6de732e1bd3fa6afe51da"
+                }
+            ]
+        },
+        "Villa 22|10.8.10.139": {
+            "name": "Villa 22",
+            "ip": "10.8.10.139",
+            "last_hash": "af6970c3a62ef5632c099796003300b661861dd19777acb526b45e11208d41d9",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140411",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_22_10.8.10.139.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_22.txt",
+                    "hash": "af6970c3a62ef5632c099796003300b661861dd19777acb526b45e11208d41d9"
+                }
+            ]
+        },
+        "Villa 23|10.8.10.140": {
+            "name": "Villa 23",
+            "ip": "10.8.10.140",
+            "last_hash": "4248a1276e548762da34d89656ef62d4446ee4b4b5207fca06f7851517c94593",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140418",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_23_10.8.10.140.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_23.txt",
+                    "hash": "5f6c0865e896d7d3ecf7eed7427d3231a20d67e59f0a16546523ddd08f35fc6e"
+                },
+                {
+                    "timestamp": "2026-11-30_142857_432762",
+                    "backup": "backup/ICX7150-C12-POE_Villa_23_10.8.10.140_2026-11-30_142857_432762.txt",
+                    "paste_ready": "paste_ready/Villa_23_2026-11-30_142857_432762.txt",
+                    "hash": "4248a1276e548762da34d89656ef62d4446ee4b4b5207fca06f7851517c94593"
+                }
+            ]
+        },
+        "Villa 24|10.8.10.141": {
+            "name": "Villa 24",
+            "ip": "10.8.10.141",
+            "last_hash": "ac00346c83ef621b948dd5b1543aef5d97b6cb810e15e962a672d2184ef8de53",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140426",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_24_10.8.10.141.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_24.txt",
+                    "hash": "ac00346c83ef621b948dd5b1543aef5d97b6cb810e15e962a672d2184ef8de53"
+                }
+            ]
+        },
+        "Villa 25|10.8.10.142": {
+            "name": "Villa 25",
+            "ip": "10.8.10.142",
+            "last_hash": "deb2a480249178f4b27270669b964bdf8322687829254758764c83e2af92e3d7",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140433",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_25_10.8.10.142.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_25.txt",
+                    "hash": "986c19339224ab0b0be660731e497b65f159c8043f7baf7148dab991f5b531fd"
+                },
+                {
+                    "timestamp": "2026-11-30_142936_138425",
+                    "backup": "backup/ICX7150-C12-POE_Villa_25_10.8.10.142_2026-11-30_142936_138425.txt",
+                    "paste_ready": "paste_ready/Villa_25_2026-11-30_142936_138425.txt",
+                    "hash": "deb2a480249178f4b27270669b964bdf8322687829254758764c83e2af92e3d7"
+                }
+            ]
+        },
+        "Villa 26|10.8.10.143": {
+            "name": "Villa 26",
+            "ip": "10.8.10.143",
+            "last_hash": "c52e880d17daba5f372dc6df35dbf9c259af24e3799b43c994605067e7ac0804",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140439",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_26_10.8.10.143.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_26.txt",
+                    "hash": "c4cc18882426b0da09fae67ee7cd8385249f7c622c693bbc96ca22574193a9ee"
+                },
+                {
+                    "timestamp": "2026-11-30_142945_801134",
+                    "backup": "backup/ICX7150-C12-POE_Villa_26_10.8.10.143_2026-11-30_142945_801134.txt",
+                    "paste_ready": "paste_ready/Villa_26_2026-11-30_142945_801134.txt",
+                    "hash": "c52e880d17daba5f372dc6df35dbf9c259af24e3799b43c994605067e7ac0804"
+                }
+            ]
+        },
+        "Villa 27|10.8.10.144": {
+            "name": "Villa 27",
+            "ip": "10.8.10.144",
+            "last_hash": "7042f8a564f83a1d269dbd6405cb12125ad39dfec40e04b83e80b61d4afb7b12",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140445",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_27_10.8.10.144.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_27.txt",
+                    "hash": "a1dbc7dd2f255d85380feb020a8e99590b345e1906a44b9a57fa2f90ed261f4c"
+                },
+                {
+                    "timestamp": "2026-11-30_142955_485358",
+                    "backup": "backup/ICX7150-C12-POE_Villa_27_10.8.10.144_2026-11-30_142955_485358.txt",
+                    "paste_ready": "paste_ready/Villa_27_2026-11-30_142955_485358.txt",
+                    "hash": "7042f8a564f83a1d269dbd6405cb12125ad39dfec40e04b83e80b61d4afb7b12"
+                }
+            ]
+        },
+        "Villa 28|10.8.10.145": {
+            "name": "Villa 28",
+            "ip": "10.8.10.145",
+            "last_hash": "e8eab370f4afd9d452d99850392a4ea9382b050e09da4b9fcfc9b9bd1b6f572d",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140452",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_28_10.8.10.145.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_28.txt",
+                    "hash": "ed8235878b394c41ec7c4d34c87d443036abde61aac6fd960ae5706d2c9e2780"
+                },
+                {
+                    "timestamp": "2026-11-30_143005_143204",
+                    "backup": "backup/ICX7150-C12-POE_Villa_28_10.8.10.145_2026-11-30_143005_143204.txt",
+                    "paste_ready": "paste_ready/Villa_28_2026-11-30_143005_143204.txt",
+                    "hash": "e8eab370f4afd9d452d99850392a4ea9382b050e09da4b9fcfc9b9bd1b6f572d"
+                }
+            ]
+        },
+        "Villa 29|10.8.10.146": {
+            "name": "Villa 29",
+            "ip": "10.8.10.146",
+            "last_hash": "afc1ac08e298461235e543ae4d047282bf8930e5dedd2dba08c6eb468fae22c6",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140458",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_29_10.8.10.146.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_29.txt",
+                    "hash": "8882d5f96c702d96af090d5d9d374b1f1eebf4220027c99e6cfb8530729e51bd"
+                },
+                {
+                    "timestamp": "2026-11-30_143014_793344",
+                    "backup": "backup/ICX7150-C12-POE_Villa_29_10.8.10.146_2026-11-30_143014_793344.txt",
+                    "paste_ready": "paste_ready/Villa_29_2026-11-30_143014_793344.txt",
+                    "hash": "afc1ac08e298461235e543ae4d047282bf8930e5dedd2dba08c6eb468fae22c6"
+                }
+            ]
+        },
+        "Villa 30|10.8.10.147": {
+            "name": "Villa 30",
+            "ip": "10.8.10.147",
+            "last_hash": "9e718da5c23fe1ae86f221723b5b1587df93f878a199583268061f7ae535939b",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140504",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_30_10.8.10.147.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_30.txt",
+                    "hash": "13cbefa85694582f3ca0ee7dd08ea0713a3a67032fc68ea097ebbb98367cdb34"
+                },
+                {
+                    "timestamp": "2026-11-30_143024_456229",
+                    "backup": "backup/ICX7150-C12-POE_Villa_30_10.8.10.147_2026-11-30_143024_456229.txt",
+                    "paste_ready": "paste_ready/Villa_30_2026-11-30_143024_456229.txt",
+                    "hash": "9e718da5c23fe1ae86f221723b5b1587df93f878a199583268061f7ae535939b"
+                }
+            ]
+        },
+        "Villa 32|10.8.10.149": {
+            "name": "Villa 32",
+            "ip": "10.8.10.149",
+            "last_hash": "9c377bd92430461515a7b682c4d79283cae8b2b38699f34cbf57d3eaed300b0c",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140526",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_32_10.8.10.149.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_32.txt",
+                    "hash": "1311525f8197603918ac0353fd86295bcd5de1c800e125e2934ac5d4a747936c"
+                },
+                {
+                    "timestamp": "2026-11-30_143042_771775",
+                    "backup": "backup/ICX7150-C12-POE_Villa_32_10.8.10.149_2026-11-30_143042_771775.txt",
+                    "paste_ready": "paste_ready/Villa_32_2026-11-30_143042_771775.txt",
+                    "hash": "9c377bd92430461515a7b682c4d79283cae8b2b38699f34cbf57d3eaed300b0c"
+                }
+            ]
+        },
+        "Villa 33|10.8.10.150": {
+            "name": "Villa 33",
+            "ip": "10.8.10.150",
+            "last_hash": "9a91adf40cc36f9696d3e302d30443389efb7f6d48f00bb358f08b5d1e27723e",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140533",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_33_10.8.10.150.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_33.txt",
+                    "hash": "282daaa0803145c2e86630c2078bb5a7eb963e3918c66d0e71ce022d085acebd"
+                },
+                {
+                    "timestamp": "2026-11-30_143051_952218",
+                    "backup": "backup/ICX7150-C12-POE_Villa_33_10.8.10.150_2026-11-30_143051_952218.txt",
+                    "paste_ready": "paste_ready/Villa_33_2026-11-30_143051_952218.txt",
+                    "hash": "9a91adf40cc36f9696d3e302d30443389efb7f6d48f00bb358f08b5d1e27723e"
+                }
+            ]
+        },
+        "Villa 34|10.8.10.151": {
+            "name": "Villa 34",
+            "ip": "10.8.10.151",
+            "last_hash": "8d7757586442eef64c80b58e983a739cef68c5b222e9716821567ffcf6003fc0",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140539",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_34_10.8.10.151.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_34.txt",
+                    "hash": "ba740279256473ff804ef8cf4eb0acba0cbe5bacbb45ea2f9c58c368d9d16283"
+                },
+                {
+                    "timestamp": "2026-11-30_143101_628615",
+                    "backup": "backup/ICX7150-C12-POE_Villa_34_10.8.10.151_2026-11-30_143101_628615.txt",
+                    "paste_ready": "paste_ready/Villa_34_2026-11-30_143101_628615.txt",
+                    "hash": "8d7757586442eef64c80b58e983a739cef68c5b222e9716821567ffcf6003fc0"
+                }
+            ]
+        },
+        "Villa 35|10.8.10.152": {
+            "name": "Villa 35",
+            "ip": "10.8.10.152",
+            "last_hash": "946a0e8d737130b5f5a01a70a5213280453b01d5fc0fd51a6ef973b49c413390",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140552",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_35_10.8.10.152.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_35.txt",
+                    "hash": "77d3048461c749ffbe8f666e40b94230e824ac6ef86512028398791d42ce93b3"
+                },
+                {
+                    "timestamp": "2026-11-30_143111_173933",
+                    "backup": "backup/ICX7150-C12-POE_Villa_35_10.8.10.152_2026-11-30_143111_173933.txt",
+                    "paste_ready": "paste_ready/Villa_35_2026-11-30_143111_173933.txt",
+                    "hash": "946a0e8d737130b5f5a01a70a5213280453b01d5fc0fd51a6ef973b49c413390"
+                }
+            ]
+        },
+        "Villa 36|10.8.10.153": {
+            "name": "Villa 36",
+            "ip": "10.8.10.153",
+            "last_hash": "786eac09081ba61f806ebb61b52a9fe78b638e1af30c429c2190be5d6abcacd5",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140558",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_36_10.8.10.153.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_36.txt",
+                    "hash": "a6bc9d65d0d22ba0ec601eafefa9dd571e2d3cc4035c11912dcefda369fe7af5"
+                },
+                {
+                    "timestamp": "2026-11-30_143120_835701",
+                    "backup": "backup/ICX7150-C12-POE_Villa_36_10.8.10.153_2026-11-30_143120_835701.txt",
+                    "paste_ready": "paste_ready/Villa_36_2026-11-30_143120_835701.txt",
+                    "hash": "786eac09081ba61f806ebb61b52a9fe78b638e1af30c429c2190be5d6abcacd5"
+                }
+            ]
+        },
+        "Villa 37|10.8.10.154": {
+            "name": "Villa 37",
+            "ip": "10.8.10.154",
+            "last_hash": "d076506401d2678e1ace9a972fb230bbfb757f894f57ca8c8063d2e574cf36c5",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140605",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_37_10.8.10.154.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_37.txt",
+                    "hash": "377ba3c851d6b7364f6d463a9ba07fbb72ddb018076a23571e9466a9c1c42eaa"
+                },
+                {
+                    "timestamp": "2026-11-30_143129_999093",
+                    "backup": "backup/ICX7150-C12-POE_Villa_37_10.8.10.154_2026-11-30_143129_999093.txt",
+                    "paste_ready": "paste_ready/Villa_37_2026-11-30_143129_999093.txt",
+                    "hash": "d076506401d2678e1ace9a972fb230bbfb757f894f57ca8c8063d2e574cf36c5"
+                }
+            ]
+        },
+        "Villa 39|10.8.10.156": {
+            "name": "Villa 39",
+            "ip": "10.8.10.156",
+            "last_hash": "fb8f25da5923d738f08891bf82238e9c61db951d0d195d55a537704e44203245",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140621",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_39_10.8.10.156.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_39.txt",
+                    "hash": "7c1d2778b6fa3ec67a3c138b8150ab1aac02810fb6a23514e704802d03c46338"
+                },
+                {
+                    "timestamp": "2026-11-30_143144_189502",
+                    "backup": "backup/ICX7150-C12-POE_Villa_39_10.8.10.156_2026-11-30_143144_189502.txt",
+                    "paste_ready": "paste_ready/Villa_39_2026-11-30_143144_189502.txt",
+                    "hash": "fb8f25da5923d738f08891bf82238e9c61db951d0d195d55a537704e44203245"
+                }
+            ]
+        },
+        "Villa 40|10.8.10.157": {
+            "name": "Villa 40",
+            "ip": "10.8.10.157",
+            "last_hash": "0f0fa1835f81ce711fee69cf1d23bc7408774e4b4d2abf3beac08084a968dc7c",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140627",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_40_10.8.10.157.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_40.txt",
+                    "hash": "6a9b7c4e5621f7c034acc49be1e44af4951ed48bc0e68de85f92f3934f7750a3"
+                },
+                {
+                    "timestamp": "2026-11-30_143153_820981",
+                    "backup": "backup/ICX7150-C12-POE_Villa_40_10.8.10.157_2026-11-30_143153_820981.txt",
+                    "paste_ready": "paste_ready/Villa_40_2026-11-30_143153_820981.txt",
+                    "hash": "0f0fa1835f81ce711fee69cf1d23bc7408774e4b4d2abf3beac08084a968dc7c"
+                }
+            ]
+        },
+        "Villa 42|10.8.10.159": {
+            "name": "Villa 42",
+            "ip": "10.8.10.159",
+            "last_hash": "0fb6b825ccf0d482df14fa4bb519d2a922e087bdea63180ec5a03b3fb1a0888c",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140644",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_42_10.8.10.159.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_42.txt",
+                    "hash": "d1c23185ca9b932d0d6833fa6bc196b3d5bbe8806f688f3ce8328a2049c7c7a4"
+                },
+                {
+                    "timestamp": "2026-11-30_143208_494715",
+                    "backup": "backup/ICX7150-C12-POE_Villa_42_10.8.10.159_2026-11-30_143208_494715.txt",
+                    "paste_ready": "paste_ready/Villa_42_2026-11-30_143208_494715.txt",
+                    "hash": "0fb6b825ccf0d482df14fa4bb519d2a922e087bdea63180ec5a03b3fb1a0888c"
+                }
+            ]
+        },
+        "Villa 43|10.8.10.160": {
+            "name": "Villa 43",
+            "ip": "10.8.10.160",
+            "last_hash": "38195b60aa9b013924fcce24f23b0f0daba78fc21641f1ca7fcd9b65594c0a40",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140652",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_43_10.8.10.160.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_43.txt",
+                    "hash": "38195b60aa9b013924fcce24f23b0f0daba78fc21641f1ca7fcd9b65594c0a40"
+                }
+            ]
+        },
+        "Villa 44|10.8.10.161": {
+            "name": "Villa 44",
+            "ip": "10.8.10.161",
+            "last_hash": "aed3967eff2446d3afe18efb7f076a66711efa7c9b3da3bfe148440246bb1583",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140659",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_44_10.8.10.161.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_44.txt",
+                    "hash": "c53567142478f7f316084861188cc0cfe8c3d037a9f6c1384a48d8c3bfefbb91"
+                },
+                {
+                    "timestamp": "2026-11-30_143247_195628",
+                    "backup": "backup/ICX7150-C12-POE_Villa_44_10.8.10.161_2026-11-30_143247_195628.txt",
+                    "paste_ready": "paste_ready/Villa_44_2026-11-30_143247_195628.txt",
+                    "hash": "aed3967eff2446d3afe18efb7f076a66711efa7c9b3da3bfe148440246bb1583"
+                }
+            ]
+        },
+        "Villa 45|10.8.10.162": {
+            "name": "Villa 45",
+            "ip": "10.8.10.162",
+            "last_hash": "0e3e64658a3b1380a2e490345337f1abea9fda133b991d599ef8e78909f08244",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140705",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_45_10.8.10.162.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_45.txt",
+                    "hash": "74d1265cea17fb283d1e4ed5cf3cf212c292f64bc880691779855dcad0571fd4"
+                },
+                {
+                    "timestamp": "2026-11-30_143256_856769",
+                    "backup": "backup/ICX7150-C12-POE_Villa_45_10.8.10.162_2026-11-30_143256_856769.txt",
+                    "paste_ready": "paste_ready/Villa_45_2026-11-30_143256_856769.txt",
+                    "hash": "0e3e64658a3b1380a2e490345337f1abea9fda133b991d599ef8e78909f08244"
+                }
+            ]
+        },
+        "Villa 46|10.8.10.163": {
+            "name": "Villa 46",
+            "ip": "10.8.10.163",
+            "last_hash": "114a51958caa9c7bcbff7abc8601e62ed06c590d75896a3640e2dde4824f6995",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140711",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_46_10.8.10.163.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_46.txt",
+                    "hash": "1ca9fc53b947ad8ea0ac968c9a1edc25003b5d6479fa380f370470a4939b7d9f"
+                },
+                {
+                    "timestamp": "2026-11-30_143306_485814",
+                    "backup": "backup/ICX7150-C12-POE_Villa_46_10.8.10.163_2026-11-30_143306_485814.txt",
+                    "paste_ready": "paste_ready/Villa_46_2026-11-30_143306_485814.txt",
+                    "hash": "114a51958caa9c7bcbff7abc8601e62ed06c590d75896a3640e2dde4824f6995"
+                }
+            ]
+        },
+        "Villa 47|10.8.10.164": {
+            "name": "Villa 47",
+            "ip": "10.8.10.164",
+            "last_hash": "61ad344e292f9cfb63829ae03e16c6fc87a7c06ca5210844fd82bd4a41136e5a",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140718",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_47_10.8.10.164.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_47.txt",
+                    "hash": "f8fa4fa81a3dace6373dd5a186a32ef1ceb1726fd9ca7a610f5d7895e6164234"
+                },
+                {
+                    "timestamp": "2026-11-30_143316_175128",
+                    "backup": "backup/ICX7150-C12-POE_Villa_47_10.8.10.164_2026-11-30_143316_175128.txt",
+                    "paste_ready": "paste_ready/Villa_47_2026-11-30_143316_175128.txt",
+                    "hash": "61ad344e292f9cfb63829ae03e16c6fc87a7c06ca5210844fd82bd4a41136e5a"
+                }
+            ]
+        },
+        "Villa 48|10.8.10.165": {
+            "name": "Villa 48",
+            "ip": "10.8.10.165",
+            "last_hash": "ecf6dcd5e478b860dc30050831c1cd7f31d7fcdbf987e3f521245ba43dba324d",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140724",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_48_10.8.10.165.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_48.txt",
+                    "hash": "e9a54331ee70ce448dd1b6ecfa5d4955df184555ef2fb9ff09d7049d17579a49"
+                },
+                {
+                    "timestamp": "2026-11-30_143325_822579",
+                    "backup": "backup/ICX7150-C12-POE_Villa_48_10.8.10.165_2026-11-30_143325_822579.txt",
+                    "paste_ready": "paste_ready/Villa_48_2026-11-30_143325_822579.txt",
+                    "hash": "ecf6dcd5e478b860dc30050831c1cd7f31d7fcdbf987e3f521245ba43dba324d"
+                }
+            ]
+        },
+        "Villa 49|10.8.10.166": {
+            "name": "Villa 49",
+            "ip": "10.8.10.166",
+            "last_hash": "22388d5e059de4ee863dd0cfc0015287ae8e9b290aca34d95dc0169b0386118b",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140730",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_49_10.8.10.166.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_49.txt",
+                    "hash": "a3005c8a6dd8d4b0581b2f80deaee87655d6e240cfc995bbd7a15268ebadf18b"
+                },
+                {
+                    "timestamp": "2026-11-30_143335_550520",
+                    "backup": "backup/ICX7150-C12-POE_Villa_49_10.8.10.166_2026-11-30_143335_550520.txt",
+                    "paste_ready": "paste_ready/Villa_49_2026-11-30_143335_550520.txt",
+                    "hash": "22388d5e059de4ee863dd0cfc0015287ae8e9b290aca34d95dc0169b0386118b"
+                }
+            ]
+        },
+        "Villa 50 - Check Config IP|10.8.10.167": {
+            "name": "Villa 50 - Check Config IP",
+            "ip": "10.8.10.167",
+            "last_hash": "b5f579202dd7cb8a344ead59b0d55048e2402591809123f405157e05835df992",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140736",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_50_-_Check_Config_IP_10.8.10.167.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_50_-_Check_Config_IP.txt",
+                    "hash": "d43931144ba44d71110372960d05168e4800742487d7a8ceaece414633cb17da"
+                },
+                {
+                    "timestamp": "2026-11-30_143345_218606",
+                    "backup": "backup/ICX7150-C12-POE_Villa_50_-_Check_Config_IP_10.8.10.167_2026-11-30_143345_218606.txt",
+                    "paste_ready": "paste_ready/Villa_50_-_Check_Config_IP_2026-11-30_143345_218606.txt",
+                    "hash": "b5f579202dd7cb8a344ead59b0d55048e2402591809123f405157e05835df992"
+                }
+            ]
+        },
+        "Villa 51|10.8.10.168": {
+            "name": "Villa 51",
+            "ip": "10.8.10.168",
+            "last_hash": "aee215182950414133f7b51552df392a46ebaf0690dd39001d90251f0518e232",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140743",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_51_10.8.10.168.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_51.txt",
+                    "hash": "d0dc50c67956c070b63a80c2e662349664110ad61b635f9eeb5d19b97dac909e"
+                },
+                {
+                    "timestamp": "2026-11-30_143355_039340",
+                    "backup": "backup/ICX7150-C12-POE_Villa_51_10.8.10.168_2026-11-30_143355_039340.txt",
+                    "paste_ready": "paste_ready/Villa_51_2026-11-30_143355_039340.txt",
+                    "hash": "aee215182950414133f7b51552df392a46ebaf0690dd39001d90251f0518e232"
+                }
+            ]
+        },
+        "Villa 52|10.8.10.169": {
+            "name": "Villa 52",
+            "ip": "10.8.10.169",
+            "last_hash": "51b8bdeb0165effc0b9418a8b07b1afbb8f05302b1e06cbb1d0494eb7caca344",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140749",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_52_10.8.10.169.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_52.txt",
+                    "hash": "0557d23c95d80988d64417d67f09c4604581e82bfc8f35a050cce12597860d9d"
+                },
+                {
+                    "timestamp": "2026-11-30_143404_705812",
+                    "backup": "backup/ICX7150-C12-POE_Villa_52_10.8.10.169_2026-11-30_143404_705812.txt",
+                    "paste_ready": "paste_ready/Villa_52_2026-11-30_143404_705812.txt",
+                    "hash": "51b8bdeb0165effc0b9418a8b07b1afbb8f05302b1e06cbb1d0494eb7caca344"
+                }
+            ]
+        },
+        "Villa 53|10.8.10.170": {
+            "name": "Villa 53",
+            "ip": "10.8.10.170",
+            "last_hash": "befaea8d22d8e581dce353d0c9782af16307b9c6a96db2f1dc3e201c7ead1125",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140755",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_53_10.8.10.170.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_53.txt",
+                    "hash": "1a549206ee7f88877c7027f794fc5ec7fde92a12d8951a5e12819e24e1c4ed0b"
+                },
+                {
+                    "timestamp": "2026-11-30_143414_346146",
+                    "backup": "backup/ICX7150-C12-POE_Villa_53_10.8.10.170_2026-11-30_143414_346146.txt",
+                    "paste_ready": "paste_ready/Villa_53_2026-11-30_143414_346146.txt",
+                    "hash": "befaea8d22d8e581dce353d0c9782af16307b9c6a96db2f1dc3e201c7ead1125"
+                }
+            ]
+        },
+        "Villa 54|10.8.10.171": {
+            "name": "Villa 54",
+            "ip": "10.8.10.171",
+            "last_hash": "947a50d85c884162e38a4dedae4f011e45dd9c352de5c72a08dcca03def9286f",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140802",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_54_10.8.10.171.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_54.txt",
+                    "hash": "b95e8ea2a40f0df3acac97aa3339df2ca2434b80d77dcac3e7eea9276f093cf1"
+                },
+                {
+                    "timestamp": "2026-11-30_143424_103687",
+                    "backup": "backup/ICX7150-C12-POE_Villa_54_10.8.10.171_2026-11-30_143424_103687.txt",
+                    "paste_ready": "paste_ready/Villa_54_2026-11-30_143424_103687.txt",
+                    "hash": "947a50d85c884162e38a4dedae4f011e45dd9c352de5c72a08dcca03def9286f"
+                }
+            ]
+        },
+        "Villa 55|10.8.10.172": {
+            "name": "Villa 55",
+            "ip": "10.8.10.172",
+            "last_hash": "9fd7b8e9ce4a7f93828e9178edb4e8f33ccabb54baa41be97e231e129e2739df",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140809",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_55_10.8.10.172.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_55.txt",
+                    "hash": "ee5c01842c8d09db1e124cdb90d358fe626363359e1e3af8ac2d32c654c6c5cf"
+                },
+                {
+                    "timestamp": "2026-11-30_143433_809316",
+                    "backup": "backup/ICX7150-C12-POE_Villa_55_10.8.10.172_2026-11-30_143433_809316.txt",
+                    "paste_ready": "paste_ready/Villa_55_2026-11-30_143433_809316.txt",
+                    "hash": "9fd7b8e9ce4a7f93828e9178edb4e8f33ccabb54baa41be97e231e129e2739df"
+                }
+            ]
+        },
+        "Villa 56|10.8.10.173": {
+            "name": "Villa 56",
+            "ip": "10.8.10.173",
+            "last_hash": "c5487cb1e17046edc468728a5340da01f42ca217d83ec5a571e66c11e2381882",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140815",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_56_10.8.10.173.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_56.txt",
+                    "hash": "b83539e040263b9b8861972cc6736d5f9f0cd6e5801ed6a549640f00c4cdfd8a"
+                },
+                {
+                    "timestamp": "2026-11-30_143443_448523",
+                    "backup": "backup/ICX7150-C12-POE_Villa_56_10.8.10.173_2026-11-30_143443_448523.txt",
+                    "paste_ready": "paste_ready/Villa_56_2026-11-30_143443_448523.txt",
+                    "hash": "c5487cb1e17046edc468728a5340da01f42ca217d83ec5a571e66c11e2381882"
+                }
+            ]
+        },
+        "Villa 57|10.8.10.174": {
+            "name": "Villa 57",
+            "ip": "10.8.10.174",
+            "last_hash": "c39e42e9ba10146051cd5eecd92c5b6f2c8c360946260d371ea065d23a018994",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140822",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_57_10.8.10.174.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_57.txt",
+                    "hash": "219dcf66439ca4e5995925dde000897756a8f0bf6b580e96192cf61cc198dd0e"
+                },
+                {
+                    "timestamp": "2026-11-30_143453_138307",
+                    "backup": "backup/ICX7150-C12-POE_Villa_57_10.8.10.174_2026-11-30_143453_138307.txt",
+                    "paste_ready": "paste_ready/Villa_57_2026-11-30_143453_138307.txt",
+                    "hash": "c39e42e9ba10146051cd5eecd92c5b6f2c8c360946260d371ea065d23a018994"
+                }
+            ]
+        },
+        "Villa 58|10.8.10.175": {
+            "name": "Villa 58",
+            "ip": "10.8.10.175",
+            "last_hash": "8cd8b157e3b2d3f19b1779f4660af0ed257449502fa063d9183689ba8f56609b",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140829",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_58_10.8.10.175.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_58.txt",
+                    "hash": "7850f860522a1a612fbdfe034c98c9637f6234a80c65a2dad97ce01ab7dda9c4"
+                },
+                {
+                    "timestamp": "2026-11-30_143502_864884",
+                    "backup": "backup/ICX7150-C12-POE_Villa_58_10.8.10.175_2026-11-30_143502_864884.txt",
+                    "paste_ready": "paste_ready/Villa_58_2026-11-30_143502_864884.txt",
+                    "hash": "8cd8b157e3b2d3f19b1779f4660af0ed257449502fa063d9183689ba8f56609b"
+                }
+            ]
+        },
+        "Villa 59|10.8.10.176": {
+            "name": "Villa 59",
+            "ip": "10.8.10.176",
+            "last_hash": "7704db912137334d44d8eff96fe9c19838bee0ad82fdd2f2d0b6f6564d408b88",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140836",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_59_10.8.10.176.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_59.txt",
+                    "hash": "307ac69b2b53296d623e3bc2b548906e51310b217630dc46a2c1d76807605acc"
+                },
+                {
+                    "timestamp": "2026-11-30_143512_520514",
+                    "backup": "backup/ICX7150-C12-POE_Villa_59_10.8.10.176_2026-11-30_143512_520514.txt",
+                    "paste_ready": "paste_ready/Villa_59_2026-11-30_143512_520514.txt",
+                    "hash": "7704db912137334d44d8eff96fe9c19838bee0ad82fdd2f2d0b6f6564d408b88"
+                }
+            ]
+        },
+        "Villa 60|10.8.10.177": {
+            "name": "Villa 60",
+            "ip": "10.8.10.177",
+            "last_hash": "ad537608823eb242b274407b912aa74597496882549370b4ea7d011747a7db92",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140842",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_60_10.8.10.177.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_60.txt",
+                    "hash": "17f453ffd94de73f8de9939a44843cd6fcd836755e37388fb1fe280006ba417e"
+                },
+                {
+                    "timestamp": "2026-11-30_143522_171324",
+                    "backup": "backup/ICX7150-C12-POE_Villa_60_10.8.10.177_2026-11-30_143522_171324.txt",
+                    "paste_ready": "paste_ready/Villa_60_2026-11-30_143522_171324.txt",
+                    "hash": "ad537608823eb242b274407b912aa74597496882549370b4ea7d011747a7db92"
+                }
+            ]
+        },
+        "Villa 62|10.8.10.179": {
+            "name": "Villa 62",
+            "ip": "10.8.10.179",
+            "last_hash": "8b43c18fbdeee3c64b2d379801de5526aa3e35e5efef34cba5ba49e985b12d23",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140906",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_62_10.8.10.179.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_62.txt",
+                    "hash": "1fb8e2fa4cfcbee4d06ef1ce9c301698b2bff750a49419f9205820d7b6fa716f"
+                },
+                {
+                    "timestamp": "2026-11-30_143541_000720",
+                    "backup": "backup/ICX7150-C12-POE_Villa_62_10.8.10.179_2026-11-30_143541_000720.txt",
+                    "paste_ready": "paste_ready/Villa_62_2026-11-30_143541_000720.txt",
+                    "hash": "8b43c18fbdeee3c64b2d379801de5526aa3e35e5efef34cba5ba49e985b12d23"
+                }
+            ]
+        },
+        "Villa 63|10.8.10.180": {
+            "name": "Villa 63",
+            "ip": "10.8.10.180",
+            "last_hash": "3e366f2ffec97548b1fa0c93a1a3e24af5d4b46cf4ee8b8bf4be8eb7424067b5",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140913",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_63_10.8.10.180.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_63.txt",
+                    "hash": "9be6749ae346dc2ae968c5b8fbc49e6cd170444f58e43d2aa804df55923e9b40"
+                },
+                {
+                    "timestamp": "2026-11-30_143550_659365",
+                    "backup": "backup/ICX7150-C12-POE_Villa_63_10.8.10.180_2026-11-30_143550_659365.txt",
+                    "paste_ready": "paste_ready/Villa_63_2026-11-30_143550_659365.txt",
+                    "hash": "3e366f2ffec97548b1fa0c93a1a3e24af5d4b46cf4ee8b8bf4be8eb7424067b5"
+                }
+            ]
+        },
+        "Villa 64|10.8.10.181": {
+            "name": "Villa 64",
+            "ip": "10.8.10.181",
+            "last_hash": "b385c711d2dbefdde850cd266b8e919c0d3c10f9b0e0c1ff3a5e59307cfb1151",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140919",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_64_10.8.10.181.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_64.txt",
+                    "hash": "91d9491a5c7971b6e8876a47738c05e00261249d1b438d66503e9f1d9640be23"
+                },
+                {
+                    "timestamp": "2026-11-30_143600_341854",
+                    "backup": "backup/ICX7150-C12-POE_Villa_64_10.8.10.181_2026-11-30_143600_341854.txt",
+                    "paste_ready": "paste_ready/Villa_64_2026-11-30_143600_341854.txt",
+                    "hash": "b385c711d2dbefdde850cd266b8e919c0d3c10f9b0e0c1ff3a5e59307cfb1151"
+                }
+            ]
+        },
+        "Villa 65|10.8.10.182": {
+            "name": "Villa 65",
+            "ip": "10.8.10.182",
+            "last_hash": "f4bb1518fab904df6d46501ae14d7753a7e45e48d7ed3e094cacda093d421cfd",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140925",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_65_10.8.10.182.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_65.txt",
+                    "hash": "0dfaa908e829a2b30a1b1166ff632c4ef57466a9c65131cdc05848a053112c49"
+                },
+                {
+                    "timestamp": "2026-11-30_143610_001125",
+                    "backup": "backup/ICX7150-C12-POE_Villa_65_10.8.10.182_2026-11-30_143610_001125.txt",
+                    "paste_ready": "paste_ready/Villa_65_2026-11-30_143610_001125.txt",
+                    "hash": "f4bb1518fab904df6d46501ae14d7753a7e45e48d7ed3e094cacda093d421cfd"
+                }
+            ]
+        },
+        "Villa 66|10.8.10.183": {
+            "name": "Villa 66",
+            "ip": "10.8.10.183",
+            "last_hash": "e6940def7216ed24fb86a3086d961317fa7307a1a3eb6ab8464d5ea2eeb3e11b",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140932",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_66_10.8.10.183.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_66.txt",
+                    "hash": "bde795d9088c0bf4fbc39b8aaa6cb258895216dce0dcae95e0d3a44f329351d8"
+                },
+                {
+                    "timestamp": "2026-11-30_143619_654264",
+                    "backup": "backup/ICX7150-C12-POE_Villa_66_10.8.10.183_2026-11-30_143619_654264.txt",
+                    "paste_ready": "paste_ready/Villa_66_2026-11-30_143619_654264.txt",
+                    "hash": "e6940def7216ed24fb86a3086d961317fa7307a1a3eb6ab8464d5ea2eeb3e11b"
+                }
+            ]
+        },
+        "Villa 67|10.8.10.184": {
+            "name": "Villa 67",
+            "ip": "10.8.10.184",
+            "last_hash": "77e0796bbc7a9b05939b37aa715be422602056b9da77668a7f5335c21fd67694",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140938",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_67_10.8.10.184.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_67.txt",
+                    "hash": "83478779873be8ae113bed214ce7faeb2a97a7f2df10c42d80c26b1e59e53a7f"
+                },
+                {
+                    "timestamp": "2026-11-30_143629_348024",
+                    "backup": "backup/ICX7150-C12-POE_Villa_67_10.8.10.184_2026-11-30_143629_348024.txt",
+                    "paste_ready": "paste_ready/Villa_67_2026-11-30_143629_348024.txt",
+                    "hash": "77e0796bbc7a9b05939b37aa715be422602056b9da77668a7f5335c21fd67694"
+                }
+            ]
+        },
+        "Villa 68|10.8.10.185": {
+            "name": "Villa 68",
+            "ip": "10.8.10.185",
+            "last_hash": "671a2f7a7614fa04289c17eb669c58521e0178ede97e44dee6689ad38599cf9a",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140944",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_68_10.8.10.185.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_68.txt",
+                    "hash": "653005195636d1412838319ab6c930dd7736bd701c24f87ab463dd3fa732f711"
+                },
+                {
+                    "timestamp": "2026-11-30_143638_985821",
+                    "backup": "backup/ICX7150-C12-POE_Villa_68_10.8.10.185_2026-11-30_143638_985821.txt",
+                    "paste_ready": "paste_ready/Villa_68_2026-11-30_143638_985821.txt",
+                    "hash": "671a2f7a7614fa04289c17eb669c58521e0178ede97e44dee6689ad38599cf9a"
+                }
+            ]
+        },
+        "Villa 69|10.8.10.186": {
+            "name": "Villa 69",
+            "ip": "10.8.10.186",
+            "last_hash": "db57a19326e3750f08f8bbfe7d00738b428f6df2af6bf7d8200bcbfd8e94c5e5",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140950",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_69_10.8.10.186.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_69.txt",
+                    "hash": "ad5e6b9d19381f532767fe8c9a0f5d3c9707ff6e1f5671054d6c673ff90a3602"
+                },
+                {
+                    "timestamp": "2026-11-30_143648_860557",
+                    "backup": "backup/ICX7150-C12-POE_Villa_69_10.8.10.186_2026-11-30_143648_860557.txt",
+                    "paste_ready": "paste_ready/Villa_69_2026-11-30_143648_860557.txt",
+                    "hash": "db57a19326e3750f08f8bbfe7d00738b428f6df2af6bf7d8200bcbfd8e94c5e5"
+                }
+            ]
+        },
+        "Villa 70|10.8.10.187": {
+            "name": "Villa 70",
+            "ip": "10.8.10.187",
+            "last_hash": "f881239017120cb06feff4776999eb826e0f2fc881a74ba0bda08c0fc4ee0f1a",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_140957",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_70_10.8.10.187.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_70.txt",
+                    "hash": "526631c5aecffdd45c73f67a09527ea28984c88ba22182ae14561811fe01ecd6"
+                },
+                {
+                    "timestamp": "2026-11-30_143658_522500",
+                    "backup": "backup/ICX7150-C12-POE_Villa_70_10.8.10.187_2026-11-30_143658_522500.txt",
+                    "paste_ready": "paste_ready/Villa_70_2026-11-30_143658_522500.txt",
+                    "hash": "f881239017120cb06feff4776999eb826e0f2fc881a74ba0bda08c0fc4ee0f1a"
+                }
+            ]
+        },
+        "Villa 71|10.8.10.188": {
+            "name": "Villa 71",
+            "ip": "10.8.10.188",
+            "last_hash": "3d30a47c22f1e53040acb4a683bf4c560a9bf164e597ca48bb544fc6ba1a0013",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_141003",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_71_10.8.10.188.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_71.txt",
+                    "hash": "2da972d431854e6ce045043bb4660a57b21ccc6fd82f3e436c78905779bcdc76"
+                },
+                {
+                    "timestamp": "2026-11-30_143708_172089",
+                    "backup": "backup/ICX7150-C12-POE_Villa_71_10.8.10.188_2026-11-30_143708_172089.txt",
+                    "paste_ready": "paste_ready/Villa_71_2026-11-30_143708_172089.txt",
+                    "hash": "3d30a47c22f1e53040acb4a683bf4c560a9bf164e597ca48bb544fc6ba1a0013"
+                }
+            ]
+        },
+        "Villa 72|10.8.10.189": {
+            "name": "Villa 72",
+            "ip": "10.8.10.189",
+            "last_hash": "d644682336914dd71c298e154b1ba55874ae5f62fc2afd79b41dde67a290a28d",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_141009",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_72_10.8.10.189.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_72.txt",
+                    "hash": "fe6848faff656dd407f0bd75799b05e77f927acd93a14c99a63447d5cf964138"
+                },
+                {
+                    "timestamp": "2026-11-30_143717_838372",
+                    "backup": "backup/ICX7150-C12-POE_Villa_72_10.8.10.189_2026-11-30_143717_838372.txt",
+                    "paste_ready": "paste_ready/Villa_72_2026-11-30_143717_838372.txt",
+                    "hash": "d644682336914dd71c298e154b1ba55874ae5f62fc2afd79b41dde67a290a28d"
+                }
+            ]
+        },
+        "Villa 73|10.8.10.190": {
+            "name": "Villa 73",
+            "ip": "10.8.10.190",
+            "last_hash": "8786875366e6d8d7237e21f80bbc7c63e4c711d89e08c437187cb967038bb5ed",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_141016",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_73_10.8.10.190.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_73.txt",
+                    "hash": "9bdce171eda41a5ddf423a539771e7336b1cc113f77214154dcefaa974942114"
+                },
+                {
+                    "timestamp": "2026-11-30_143727_477331",
+                    "backup": "backup/ICX7150-C12-POE_Villa_73_10.8.10.190_2026-11-30_143727_477331.txt",
+                    "paste_ready": "paste_ready/Villa_73_2026-11-30_143727_477331.txt",
+                    "hash": "8786875366e6d8d7237e21f80bbc7c63e4c711d89e08c437187cb967038bb5ed"
+                }
+            ]
+        },
+        "Villa 74|10.8.10.191": {
+            "name": "Villa 74",
+            "ip": "10.8.10.191",
+            "last_hash": "32ad6922035449477414a7bf38c16307fa3125621731ca36a936df60e28af06e",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_141022",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_74_10.8.10.191.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_74.txt",
+                    "hash": "0e711575b2f0f97a49c1b07ea1cac36094c67058e33d5f78433a55478842b697"
+                },
+                {
+                    "timestamp": "2026-11-30_143737_145361",
+                    "backup": "backup/ICX7150-C12-POE_Villa_74_10.8.10.191_2026-11-30_143737_145361.txt",
+                    "paste_ready": "paste_ready/Villa_74_2026-11-30_143737_145361.txt",
+                    "hash": "32ad6922035449477414a7bf38c16307fa3125621731ca36a936df60e28af06e"
+                }
+            ]
+        },
+        "Villa 75|10.8.10.192": {
+            "name": "Villa 75",
+            "ip": "10.8.10.192",
+            "last_hash": "63adca9e3cfa2a1e9d97bb3d4bed1450bac36751e67d72dffef56facb8247cd4",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_141028",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_75_10.8.10.192.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_75.txt",
+                    "hash": "be207020c04e4740c90666249f052528a12206cd132da0ee26ea441675649385"
+                },
+                {
+                    "timestamp": "2026-11-30_143746_807009",
+                    "backup": "backup/ICX7150-C12-POE_Villa_75_10.8.10.192_2026-11-30_143746_807009.txt",
+                    "paste_ready": "paste_ready/Villa_75_2026-11-30_143746_807009.txt",
+                    "hash": "63adca9e3cfa2a1e9d97bb3d4bed1450bac36751e67d72dffef56facb8247cd4"
+                }
+            ]
+        },
+        "Villa 76|10.8.10.193": {
+            "name": "Villa 76",
+            "ip": "10.8.10.193",
+            "last_hash": "7179ea68d76011583d7859b0038ec52ebd2f1b4a948fa0a0bb91060099c5498e",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_141035",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_76_10.8.10.193.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_76.txt",
+                    "hash": "08e350fb0d5c1c7c363221b4cdb245fc7608607984ac94c1d3e824e2357a2c2c"
+                },
+                {
+                    "timestamp": "2026-11-30_143756_449386",
+                    "backup": "backup/ICX7150-C12-POE_Villa_76_10.8.10.193_2026-11-30_143756_449386.txt",
+                    "paste_ready": "paste_ready/Villa_76_2026-11-30_143756_449386.txt",
+                    "hash": "7179ea68d76011583d7859b0038ec52ebd2f1b4a948fa0a0bb91060099c5498e"
+                }
+            ]
+        },
+        "Villa 77|10.8.10.194": {
+            "name": "Villa 77",
+            "ip": "10.8.10.194",
+            "last_hash": "7bf130d1558dc91ecbe3444066897c6d83ee45464d043c90e5a65d1a31cf01d4",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_141041",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_77_10.8.10.194.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_77.txt",
+                    "hash": "fb548979ff905099e1fb9edbc7eeab2be8dd57d9d6cd28b262d3009c06eee7ff"
+                },
+                {
+                    "timestamp": "2026-11-30_143806_118722",
+                    "backup": "backup/ICX7150-C12-POE_Villa_77_10.8.10.194_2026-11-30_143806_118722.txt",
+                    "paste_ready": "paste_ready/Villa_77_2026-11-30_143806_118722.txt",
+                    "hash": "7bf130d1558dc91ecbe3444066897c6d83ee45464d043c90e5a65d1a31cf01d4"
+                }
+            ]
+        },
+        "Villa 78|10.8.10.195": {
+            "name": "Villa 78",
+            "ip": "10.8.10.195",
+            "last_hash": "49e4e0b27f27188c8de4bf7121efc7e30b1c2c0ca10c16388f6f358e26c0e54d",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_141047",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_78_10.8.10.195.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_78.txt",
+                    "hash": "4dda12bdc7696957d5b8a02c55418972a70f971f20d974c29fff126009f11761"
+                },
+                {
+                    "timestamp": "2026-11-30_143815_852351",
+                    "backup": "backup/ICX7150-C12-POE_Villa_78_10.8.10.195_2026-11-30_143815_852351.txt",
+                    "paste_ready": "paste_ready/Villa_78_2026-11-30_143815_852351.txt",
+                    "hash": "49e4e0b27f27188c8de4bf7121efc7e30b1c2c0ca10c16388f6f358e26c0e54d"
+                }
+            ]
+        },
+        "Villa 79|10.8.10.196": {
+            "name": "Villa 79",
+            "ip": "10.8.10.196",
+            "last_hash": "3b6ccaa3b87b3bdcb5437aa626e05361a6face4d7e9d5659aff08609adf3e3d4",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_141054",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_79_10.8.10.196.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_79.txt",
+                    "hash": "65a98479e155f883a7484dcb1097d888ac97e6a088930fa9048e137dda6e8ac6"
+                },
+                {
+                    "timestamp": "2026-11-30_143825_508985",
+                    "backup": "backup/ICX7150-C12-POE_Villa_79_10.8.10.196_2026-11-30_143825_508985.txt",
+                    "paste_ready": "paste_ready/Villa_79_2026-11-30_143825_508985.txt",
+                    "hash": "3b6ccaa3b87b3bdcb5437aa626e05361a6face4d7e9d5659aff08609adf3e3d4"
+                }
+            ]
+        },
+        "Villa 80|10.8.10.197": {
+            "name": "Villa 80",
+            "ip": "10.8.10.197",
+            "last_hash": "79f99d306cdc6dd0b476d1f69d43665c1df549d52f0b9062850fa1ccc4a91a71",
+            "history": [
+                {
+                    "timestamp": "2026-11-26_141100",
+                    "backup": "backup/2026-11-26/Stackable_ICX7150-C12-POE_Villa_80_10.8.10.197.txt",
+                    "paste_ready": "paste_ready/2026-11-26/Villa_80.txt",
+                    "hash": "cac2dc4af9b040365c1526055ea99db4e0f5adb87d1330805c8c5d91d0d9e6c4"
+                },
+                {
+                    "timestamp": "2026-11-30_143835_178362",
+                    "backup": "backup/ICX7150-C12-POE_Villa_80_10.8.10.197_2026-11-30_143835_178362.txt",
+                    "paste_ready": "paste_ready/Villa_80_2026-11-30_143835_178362.txt",
+                    "hash": "79f99d306cdc6dd0b476d1f69d43665c1df549d52f0b9062850fa1ccc4a91a71"
+                }
+            ]
+        },
+        "Villa 05|10.8.10.123": {
+            "name": "Villa 05",
+            "ip": "10.8.10.123",
+            "last_hash": "d7802f2d4c34391ef1f4389df9553d100016bbdd7192a778b52b8b05bbafd86a",
+            "history": [
+                {
+                    "timestamp": "2026-11-30_142220_118089",
+                    "backup": "backup/ICX7150-C12-POE_Villa_05_10.8.10.123_2026-11-30_142220_118089.txt",
+                    "paste_ready": "paste_ready/Villa_05_2026-11-30_142220_118089.txt",
+                    "hash": "d7802f2d4c34391ef1f4389df9553d100016bbdd7192a778b52b8b05bbafd86a"
+                }
+            ]
+        },
+        "Villa 31|10.8.10.148": {
+            "name": "Villa 31",
+            "ip": "10.8.10.148",
+            "last_hash": "4c130b49ce77e5e97fa7ed1d5c08e0fe6fbb14e77057f2a8bf5b8d64b17987f6",
+            "history": [
+                {
+                    "timestamp": "2026-11-30_143033_613010",
+                    "backup": "backup/ICX7150-C12-POE_Villa_31_10.8.10.148_2026-11-30_143033_613010.txt",
+                    "paste_ready": "paste_ready/Villa_31_2026-11-30_143033_613010.txt",
+                    "hash": "4c130b49ce77e5e97fa7ed1d5c08e0fe6fbb14e77057f2a8bf5b8d64b17987f6"
+                }
+            ]
+        },
+        "Villa 61|10.8.10.178": {
+            "name": "Villa 61",
+            "ip": "10.8.10.178",
+            "last_hash": "2d45660f1226e190072a4ccbad387734f47d19c63f4143b2876518138adc4ccb",
+            "history": [
+                {
+                    "timestamp": "2026-11-30_143531_311733",
+                    "backup": "backup/ICX7150-C12-POE_Villa_61_10.8.10.178_2026-11-30_143531_311733.txt",
+                    "paste_ready": "paste_ready/Villa_61_2026-11-30_143531_311733.txt",
+                    "hash": "2d45660f1226e190072a4ccbad387734f47d19c63f4143b2876518138adc4ccb"
+                }
+            ]
+        }
+    }
+}

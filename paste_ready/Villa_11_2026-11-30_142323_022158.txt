@@ -1,0 +1,36 @@
+configure terminal
+vlan 1 name DEFAULT-VLAN by port
+vlan 10 by port
+tagged ethe 1/3/1 to 1/3/2
+vlan 210 by port
+tagged ethe 1/3/1 to 1/3/2
+untagged ethe 1/1/6 to 1/1/7
+vlan 500 by port
+tagged ethe 1/1/2 ethe 1/1/8 ethe 1/3/1 to 1/3/2
+vlan 1000 by port
+tagged ethe 1/1/2 ethe 1/1/8 ethe 1/3/1 to 1/3/2
+vlan 1001 by port
+tagged ethe 1/1/2 ethe 1/1/8 ethe 1/2/1 to 1/2/2 ethe 1/3/1 to 1/3/2
+vlan 1100 by port
+tagged ethe 1/1/2 ethe 1/1/8 ethe 1/3/1 to 1/3/2
+vlan 1200 by port
+tagged ethe 1/3/1 to 1/3/2
+untagged ethe 1/1/1 ethe 1/1/3 ethe 1/1/5 ethe 1/1/9
+multicast active
+multicast version 2
+vlan 2300 by port
+tagged ethe 1/3/1 to 1/3/2
+untagged ethe 1/1/4 ethe 1/1/10 to 1/1/12
+hostname AS-V-VL1_ODF-11-01
+ip address 10.8.10.129 255.255.255.0
+snmp-server community ..... ro
+interface ethernet 1/1/2
+dual-mode  500
+interface ethernet 1/1/8
+dual-mode  500
+interface ethernet 1/3/1
+speed-duplex 1000-full
+interface ethernet 1/3/2
+speed-duplex 1000-full
+lldp run
+end

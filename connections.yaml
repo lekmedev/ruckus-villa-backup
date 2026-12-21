@@ -1,0 +1,475 @@
+connections:
+  - name: "Villa 01"
+    protocol: telnet
+    ip: 10.8.10.119
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 02"
+    protocol: telnet
+    ip: 10.8.10.120
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 03"
+    protocol: telnet
+    ip: 10.8.10.121
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 04"
+    protocol: telnet
+    ip: 10.8.10.122
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 05"
+    protocol: telnet
+    ip: 10.8.10.123
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 06"
+    protocol: telnet
+    ip: 10.8.10.124
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 07"
+    protocol: telnet
+    ip: 10.8.10.125
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 08"
+    protocol: telnet
+    ip: 10.8.10.126
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 09"
+    protocol: telnet
+    ip: 10.8.10.127
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 10"
+    protocol: telnet
+    ip: 10.8.10.128
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 11"
+    protocol: telnet
+    ip: 10.8.10.129
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 12"
+    protocol: telnet
+    ip: 10.8.10.130
+    port: 23
+    username: super
+    password: null
+  - name: "Villa 14"
+    protocol: telnet
+    ip: 10.8.10.131
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 15"
+    protocol: telnet
+    ip: 10.8.10.132
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 16"
+    protocol: ssh
+    ip: 10.8.10.133
+    port: 22
+    username: super
+    password: null
+  - name: "Villa 17"
+    protocol: telnet
+    ip: 10.8.10.134
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 18"
+    protocol: telnet
+    ip: 10.8.10.135
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 19"
+    protocol: telnet
+    ip: 10.8.10.136
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 20"
+    protocol: ssh
+    ip: 10.8.10.137
+    port: 22
+    username: super
+    password: null
+  - name: "Villa 21"
+    protocol: telnet
+    ip: 10.8.10.138
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 22"
+    protocol: ssh
+    ip: 10.8.10.139
+    port: 22
+    username: super
+    password: null
+  - name: "Villa 23"
+    protocol: telnet
+    ip: 10.8.10.140
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 24"
+    protocol: ssh
+    ip: 10.8.10.141
+    port: 22
+    username: admin
+    password: null
+  - name: "Villa 25"
+    protocol: telnet
+    ip: 10.8.10.142
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 26"
+    protocol: telnet
+    ip: 10.8.10.143
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 27"
+    protocol: telnet
+    ip: 10.8.10.144
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 28"
+    protocol: telnet
+    ip: 10.8.10.145
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 29"
+    protocol: telnet
+    ip: 10.8.10.146
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 30"
+    protocol: telnet
+    ip: 10.8.10.147
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 31"
+    protocol: telnet
+    ip: 10.8.10.148
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 32"
+    protocol: telnet
+    ip: 10.8.10.149
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 33"
+    protocol: telnet
+    ip: 10.8.10.150
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 34"
+    protocol: telnet
+    ip: 10.8.10.151
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 35"
+    protocol: telnet
+    ip: 10.8.10.152
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 36"
+    protocol: telnet
+    ip: 10.8.10.153
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 37"
+    protocol: telnet
+    ip: 10.8.10.154
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 38 - Web Check Pass"
+    protocol: ssh
+    ip: 10.8.10.155
+    port: 22
+    username: null
+    password: null
+  - name: "Villa 39"
+    protocol: telnet
+    ip: 10.8.10.156
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 40"
+    protocol: telnet
+    ip: 10.8.10.157
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 41 - Web"
+    protocol: ssh
+    ip: 10.8.10.158
+    port: 22
+    username: admin
+    password: null
+  - name: "Villa 42"
+    protocol: telnet
+    ip: 10.8.10.159
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 43"
+    protocol: ssh
+    ip: 10.8.10.160
+    port: 22
+    username: super
+    password: null
+  - name: "Villa 44"
+    protocol: telnet
+    ip: 10.8.10.161
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 45"
+    protocol: telnet
+    ip: 10.8.10.162
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 46"
+    protocol: telnet
+    ip: 10.8.10.163
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 47"
+    protocol: telnet
+    ip: 10.8.10.164
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 48"
+    protocol: telnet
+    ip: 10.8.10.165
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 49"
+    protocol: telnet
+    ip: 10.8.10.166
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 50 - Check Config IP"
+    protocol: telnet
+    ip: 10.8.10.167
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 51"
+    protocol: telnet
+    ip: 10.8.10.168
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 52"
+    protocol: telnet
+    ip: 10.8.10.169
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 53"
+    protocol: telnet
+    ip: 10.8.10.170
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 54"
+    protocol: telnet
+    ip: 10.8.10.171
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 55"
+    protocol: telnet
+    ip: 10.8.10.172
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 56"
+    protocol: telnet
+    ip: 10.8.10.173
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 57"
+    protocol: telnet
+    ip: 10.8.10.174
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 58"
+    protocol: telnet
+    ip: 10.8.10.175
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 59"
+    protocol: telnet
+    ip: 10.8.10.176
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 60"
+    protocol: telnet
+    ip: 10.8.10.177
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 61"
+    protocol: telnet
+    ip: 10.8.10.178
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 62"
+    protocol: telnet
+    ip: 10.8.10.179
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 63"
+    protocol: telnet
+    ip: 10.8.10.180
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 64"
+    protocol: telnet
+    ip: 10.8.10.181
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 65"
+    protocol: telnet
+    ip: 10.8.10.182
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 66"
+    protocol: telnet
+    ip: 10.8.10.183
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 67"
+    protocol: telnet
+    ip: 10.8.10.184
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 68"
+    protocol: telnet
+    ip: 10.8.10.185
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 69"
+    protocol: telnet
+    ip: 10.8.10.186
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 70"
+    protocol: telnet
+    ip: 10.8.10.187
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 71"
+    protocol: telnet
+    ip: 10.8.10.188
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 72"
+    protocol: telnet
+    ip: 10.8.10.189
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 73"
+    protocol: telnet
+    ip: 10.8.10.190
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 74"
+    protocol: telnet
+    ip: 10.8.10.191
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 75"
+    protocol: telnet
+    ip: 10.8.10.192
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 76"
+    protocol: telnet
+    ip: 10.8.10.193
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 77"
+    protocol: telnet
+    ip: 10.8.10.194
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 78"
+    protocol: telnet
+    ip: 10.8.10.195
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 79"
+    protocol: telnet
+    ip: 10.8.10.196
+    port: 23
+    username: null
+    password: null
+  - name: "Villa 80"
+    protocol: telnet
+    ip: 10.8.10.197
+    port: 23
+    username: null
+    password: null
